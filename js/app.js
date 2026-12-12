@@ -331,7 +331,7 @@ function tick() {
     lastMinute = key;
     clockEl.textContent = `${hh}:${m}`;
     dateEl.textContent = now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
-    document.title = 'New Tab';
+    document.title = 'My Tab';
     if (typeof fitTopbar === 'function') requestAnimationFrame(fitTopbar);
   }
   setTimeout(tick, 1000 - now.getMilliseconds() + 5);
